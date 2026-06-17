@@ -96,11 +96,11 @@ Do not implement Coop domain code without an active GitHub sub-issue.
 
 ## Next sub-issues (after GitHub bootstrap)
 
-1. **v0.0.1** — Cognito auth smoke + CI green on `develop`
-2. **v0.1.0 #5** — Terms acceptance gate before intake
-3. **v0.1.0 #6** — LLM chat endpoint + Blade UI
+1. **[#9](https://github.com/Bmsandoval/coop/issues/9)** — Cognito auth smoke + CI green on `develop` (v0.0.1)
+2. **[#10](https://github.com/Bmsandoval/coop/issues/10)** — Terms acceptance gate before intake (v0.1.0)
+3. **[#11](https://github.com/Bmsandoval/coop/issues/11)** — LLM chat endpoint + Blade UI (v0.1.0)
 
-See [poc-release-index.md](./docs/planning/poc-release-index.md) for full map.
+See [poc-release-index.md](./docs/planning/poc-release-index.md) for full map (issues [#1](https://github.com/Bmsandoval/coop/issues/1)–[#18](https://github.com/Bmsandoval/coop/issues/18)).
 
 ---
 

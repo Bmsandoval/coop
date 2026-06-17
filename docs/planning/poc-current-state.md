@@ -10,7 +10,7 @@ _Last updated: 2026-06-16_
 | **Coop domain** | Not implemented — planning docs only |
 | **LLM intake** | Specified in [llm-intake.md](./llm-intake.md) |
 | **Tracker / admin** | Specified in [product-phases.md](./product-phases.md) |
-| **GitHub** | Repo + issues pending creation |
+| **GitHub** | [Bmsandoval/coop](https://github.com/Bmsandoval/coop) — issues [#1](https://github.com/Bmsandoval/coop/issues/1)–[#18](https://github.com/Bmsandoval/coop/issues/18) |
 | **Deploy** | Local dev only; hub-prod deferred to MVP |
 
 ## What works today (inherited from starter)
