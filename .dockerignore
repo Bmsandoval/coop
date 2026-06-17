@@ -1,0 +1,15 @@
+vendor/
+node_modules/
+database/database.sqlite
+.env
+.env.*
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+.git/
+tests/
+docs/
+scripts/
+.phpunit.result.cache
+bootstrap/cache/*.php
